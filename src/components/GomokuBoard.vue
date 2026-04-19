@@ -290,17 +290,22 @@ const isStarPoint = (row: number, col: number): boolean => {
   padding: 4px 12px;
   border-radius: 15px;
   font-weight: bold;
+  box-sizing: border-box;
+  border: 2px solid transparent;
+  min-width: 54px;
+  text-align: center;
 }
 
 .player-indicator.black {
   background: #1a1a1a;
   color: white;
+  border-color: #1a1a1a;
 }
 
 .player-indicator.white {
   background: #f8f9fa;
   color: #333;
-  border: 2px solid #ccc;
+  border-color: #ccc;
 }
 
 .board-wrapper {
